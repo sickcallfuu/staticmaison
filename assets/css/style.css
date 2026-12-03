@@ -336,13 +336,10 @@ img[class*="emoji"][src$=".svg"] {
   }
 }
 
-
-  
-
 @media screen and (width <=50rem) {
 
   body {
-    padding: 0em 0.4em;
+    padding: 0em 0.2em;
     margin: 0;
     font-size: 1.125em;
     line-height: 1.4em;
@@ -356,6 +353,7 @@ img[class*="emoji"][src$=".svg"] {
   figure {
     max-width: 100%;
     margin: 0;
+    padding: 0;
   }
 
   /*gallery*/
@@ -368,8 +366,8 @@ img[class*="emoji"][src$=".svg"] {
   }
 
   .gallery>.item {
-    max-width: 8em;
-    padding: 0.1em;
+    max-width: 7em;
+    padding: 0em;
 
   }
 
