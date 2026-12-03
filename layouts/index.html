@@ -3,23 +3,17 @@
 {{- partial "head.html" . -}}
 
 <body>
-  {{- partial "header.html" . -}}
+  <div class="wrapper">
   <picture>
     <source srcset="/images/double2_darkmode.png" class="main" media="(prefers-color-scheme:dark)" width="818" height="646" alt="Henny and Bora">
     <img src="/images/double2-crop.png" class="main" width="818" height="646" alt="Henny and Bora">
     </picture>
-  <address>Margot Ferrick <a href="mailto:m&commat;margot&period;maison">m&commat;margot&period;maison</a></address>
-  <p><strong><i>Some content is explicit and labeled as <span style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span> .</i></strong></p>
+  <address>Margot Ferrick / <a href="mailto:m&commat;margot&period;maison">m&commat;margot&period;maison</a></address>
+  <p><strong>Some content is explicit and labeled as <span style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span> .</strong></p>
 
 
-               <details>
-              <summary>Updated {{ range (where .Site.Pages "Section" "up_log") }}{{ range first 1 .Data.Pages }} <a href="{{.RelPermalink}}">{{.Title}}</a>.{{ end }}{{ end }}
-              </summary>
-             {{ range (where .Site.Pages "Section"
-                "up_log") }}{{ range first 1 .Data.Pages }}{{ .Summary }}<p><a href="{{.RelPermalink}}">full post</a> / <a href="/up_log">all updates</a></p>{{end}}{{ end }}
-
-
-</details>
+              <p>Updated {{ range (where .Site.Pages "Section" "up_log") }}{{ range first 1 .Data.Pages }} <a href="{{.RelPermalink}}">{{.Title}}</a>.{{ end }}{{ end }}</p>
+  </div>
             <main>
         <h1 style="display:none;">margot.maison</h1>
               <div id="columns">

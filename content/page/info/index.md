@@ -3,12 +3,10 @@ title: "about"
 date: 2025-02-07
 lastmod: 2026-08-30
 type: page
-draft: false
-toc: true
 weight: 1
 ---
-
 # me
+
 <a href="http://cupped-expressions.net/cheese/quiz/" TARGET=NEW><img src="/images/swiss03.gif" border=0 width=226 height=93 alt="I am swiss cheese!"></a> 
 
 Margot Ferrick
@@ -21,7 +19,6 @@ Born 1988 on Long Island, NY, USA. Now living somewhere in the middle of the cou
 
 
 # elsewhere
-
 
 *   [pixiv](https://www.pixiv.net/en/users/83480423)
 *   [patreon](https://www.patreon.com/margotmaison)
