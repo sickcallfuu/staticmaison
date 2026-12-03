@@ -4,12 +4,11 @@
 
 <body>
   <div class="wrapper">
-  <picture>
-    <source srcset="/images/double2_darkmode.png" class="main" media="(prefers-color-scheme:dark)" width="818" height="646" alt="Henny and Bora">
-    <img src="/images/double2-crop.png" class="main" width="818" height="646" alt="Henny and Bora">
+  <picture class="home_image">
+    <img src="/images/double-light2.png" class="pixel" width="818" height="646" alt="Henny and Bora">
     </picture>
   <address>Margot Ferrick / <a href="mailto:m&commat;margot&period;maison">m&commat;margot&period;maison</a></address>
-  <span style="font-style: italic; font-weight: bold; color: #9f1239;" >Some content is explicit and labeled as <span style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span> .</span>
+  <span style="font-style: italic; font-weight: bold;" >Some content is explicit and labeled as <span style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span> .</span>
 
 
               <span style="" >Updated {{ range (where .Site.Pages "Section" "up_log") }}{{ range first 1 .Data.Pages }} <a href="{{.RelPermalink}}">{{.Title}}</a>.{{ end }}{{ end }}</span>
@@ -46,19 +45,19 @@
                     {{ range where .Pages "Type" "comics" }}
                     {{ range .Pages.ByLastmod.Reverse }}
                     <li>{{.Date.Format "2006-01-02"}}
-                        ...
+                        .....
                         <a href="{{.RelPermalink}}">{{.Title}}</a>
                     </li>
                     {{ end }}
                     {{ end }}
-                    <li>2012-09-01 ... <a href="https://nycartoonlibrary.org/margotspider.html">Spider's Visit</a> (at nycartoonlibrary.org)</li>
+                    <li>2012-09-01 ..... <a href="https://nycartoonlibrary.org/margotspider.html">Spider's Visit</a> (at nycartoonlibrary.org)</li>
                 </ul>
                 <h3>very short oneshots</h3>
                 <ul>
                     {{ range where .Pages "Type" "oneshots" }}
                     {{ range .Pages.ByLastmod.Reverse }}
                     <li>{{.Date.Format "2006-01-02"}}
-                        ...
+                        .....
                         <a href="{{.RelPermalink}}">{{.Title}}</a>
                     </li>
                     {{ end }}
@@ -72,7 +71,7 @@
                     {{ range where .Pages "Type" "art"}}
                     {{ range .Pages.ByLastmod.Reverse }}
                     <li>{{ .Lastmod.Format "2006-01-02" }}
-                      ...
+                      .....
                       <a href="{{.RelPermalink}}">{{.Title}}</a>
                         {{- if
                         .Params.tags }}
@@ -92,7 +91,7 @@
                     {{ range where .Pages "Type" "illus" }}
                     {{ range .Pages.ByLastmod.Reverse }}
                     <li>{{.Date.Format "2006-01-02"}}
-                        ...
+                        .....
                         <a href="{{.RelPermalink}}">{{.Title}}</a>
                     </li>
                     {{ end }}
@@ -119,7 +118,7 @@
                 <ul>
                     <li>
                         <a href="https://fuu.margot.maison">fuu</a>: I really love games made by
-                        the developer Fromsoft, especially Dark Souls and Elden Ring. I keep my fanart over here...
+                        the developer Fromsoft, especially Dark Souls and Elden Ring. I keep my fanart over here.....
                     </li>
                     <li>
                         <a href="https://www.breakdownpress.com/store/half-gold-half-dung-by-margot-ferrick">Half
