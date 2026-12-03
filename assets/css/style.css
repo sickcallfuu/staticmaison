@@ -30,7 +30,7 @@ body {
   font-family: 'Times New Roman', Times, serif;
   font-size: 1.1em;
   font-weight: 100;
-  line-height: 1.2;
+  line-height: 1.4;
   max-width: 100%;
   margin: 0 auto;
   padding: 0.4em;
@@ -75,6 +75,7 @@ h6 {
 
 ul, ol {
   text-align: left;
+  padding-bottom: 1em;
 }
 
 ul,
