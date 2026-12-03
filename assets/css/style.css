@@ -101,7 +101,7 @@ dt,
 dd {
   margin: auto;
   max-width: 32em;
-  font-size: small;
+  font-size: 1em;
 }
 
 strong {
