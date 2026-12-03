@@ -285,6 +285,17 @@ img[class*="emoji"][src$=".svg"] {
     background-color: #373738;
   }
 
+  .highlight {
+    font-weight: 600;
+    color:#8a79ab;
+    border:0;
+    background-color:inherit;
+  }
+
+  .highlight > a[href] {
+    text-decoration: none;
+  }
+
   hr {
     border: none;
     border-top: rgb(121, 107, 107) 1px solid;
