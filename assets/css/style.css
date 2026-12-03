@@ -136,9 +136,14 @@ header {
 }
 
 footer {
+  color: inherit;
   font-size: small;
   text-align: center;
   padding: 0.4em 0.4em 1em 0.4em;
+}
+
+footer > a {
+  color: inherit;
 }
 
 table {
