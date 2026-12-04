@@ -1,6 +1,7 @@
 /archive/
 /public/
 /resources/_gen/
+/tmp/
 /assets/jsconfig.json
 hugo_stats.json
 hugo.exe
