@@ -1,7 +1,7 @@
 {{define "main"}}
 <dl>
     <dt style="visibility: hidden;">info:</dt>
-    <dd>{{ .Date.Format "2006-01-02" }}</dd>
+    <dd><strong>{{ .Date.Format "2006-01-02" }}</strong></dd>
     {{ if .Params.pageCount }}
     <dd>{{ .Params.pageCount }}</dd>
     {{ end }}
