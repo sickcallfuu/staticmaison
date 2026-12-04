@@ -9,31 +9,21 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
         <meta charset="UTF-8"/>
         <style>
-
-          article {
-            padding-bottom: 1em;
-            border-bottom: 1px dotted #111;
-            }
-            
           @media (prefers-color-scheme: dark) {
+            :root {
+               --bg: #1a1a1a;
+               --text: #d9d9d9;
+               --accent: #404040;
+               --highlight: #9f1239;
+               }
             body {
-                background-color: #111;
-                color: gainsboro;
+                background-color: var(--bg);
+                color: var(--text);
                 }
-
-            h1, h2, h3, h4, h5, h6 {
-                color: silver;
-                }
-
             a, a:hover, a:visited {
-                color: gainsboro;
+                color: var(--text)
                 }
-
-            article {
-                border-bottom: 1px dotted silver;
-            }
           }
-
         </style>
       </head>
       <body>
