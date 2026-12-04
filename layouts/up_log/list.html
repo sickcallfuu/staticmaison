@@ -1,0 +1,20 @@
+{{define "main"}}
+<a href="../index.xml" class="button">&#9733;RSS&#9733;</a>
+
+<!--$paginator-->
+{{$p := .Pages}}
+{{if .IsHome}}
+{{$p = where site.RegularPages "Type" "in" site.Params.mainSections}}
+{{else if eq .Kind "taxonomy"}}
+{{$p = $p.ByTitle}}
+{{end}}
+{{$paginator := .Paginate $p}}
+
+<!--list-->
+	{{ range (where .Data.Pages.ByLastmod.Reverse "Section" "!=" "") }}
+	<a style="display: block; line-height: 1.8;" href="{{.RelPermalink}}">{{.Title}}</a>
+	{{end}}
+<!--pagination-->
+{{template "_internal/pagination.html" .}}
+
+{{end}}

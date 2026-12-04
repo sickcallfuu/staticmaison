@@ -29,6 +29,7 @@ body {
   --bg: #f5f5f5;
   --text: #262626;
   --accent: #ddd6fe;
+  --highlight: #f0c88d;
 }
 
 body {
@@ -116,10 +117,6 @@ a[href]:visited {
   color: #525252;
 }
 
-.highlight {
-  background-color: #f0c88d;
-}
-
 a[href]:hover {
   background-color: var(--accent);
 }
@@ -129,6 +126,26 @@ a[href]:hover {
 th {
   color: inherit;
 }
+
+.highlight {
+  background-color: var(--highlight);
+}
+
+
+.button {
+  font-size:smaller;
+  text-decoration: none;
+  width:auto;
+  height:auto;
+  margin-bottom: 1em;
+  background-color:var(--highlight);
+}
+
+.button:hover {
+  background-color: #d0451b !important;
+}
+
+              
 
 hr {
   border: none;
@@ -277,6 +294,8 @@ img[class*="emoji"][src$=".svg"] {
 :root {
   --bg: #1a1a1a;
   --text: #d9d9d9;
+  --accent: #404040;
+  --highlight: #9f1239;
 }
 
   h1,
@@ -304,7 +323,7 @@ img[class*="emoji"][src$=".svg"] {
   }
 
   #columns {
-    column-rule: 1px solid #404040;
+    column-rule: 1px solid var(--accent);
   }
 
   .pixel {
