@@ -3,33 +3,39 @@
 {{- partial "head.html" . -}}
 
 <body>
-  <div class="wrapper">
-  <picture class="home_image">
-    <img src="/images/double-light2.png" class="pixel" width="818" height="646" alt="Henny and Bora">
-    </picture>
-  <address>Margot Ferrick / <a href="mailto:m&commat;margot&period;maison">m&commat;margot&period;maison</a></address>
-  <span style="font-style: italic; font-weight: bold;" >Some content is explicit and labeled as <span style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span> .</span>
+    <div class="wrapper">
+        <picture>
+            <source srcset="/images/double2_darkmode.png" class="main" media="(prefers-color-scheme:dark)" width="818"
+                height="646" alt="Henny and Bora">
+            <img src="/images/double-light2.png" class="main" width="818" height="646" alt="Henny and Bora">
+        </picture>
+        <address>Margot Ferrick / <a href="mailto:m&commat;margot&period;maison">m&commat;margot&period;maison</a>
+        </address>
+        <span style="font-style: italic; font-weight: bold;">Some content is explicit and labeled as <span
+                style="font-size: smaller; font-weight: bold; color: #9f1239; background-color: inherit;border: #9f1239 solid 1px; padding: 0.1em">R-18</span>
+            .</span>
 
 
-              <span style="" >Updated {{ range (where .Site.Pages "Section" "up_log") }}{{ range first 1 .Data.Pages }} <a href="{{.RelPermalink}}">{{.Title}}</a>.{{ end }}{{ end }}</span>
-  </div>
-            <main>
+        <span style="">Updated {{ range (where .Site.Pages "Section" "up_log") }}{{ range first 1 .Data.Pages }} <a
+                href="{{.RelPermalink}}">{{.Title}}</a>.{{ end }}{{ end }}</span>
+    </div>
+    <main>
         <h1 style="display:none;">margot.maison</h1>
-              <div id="columns">
-                <section id="info">
-                  <h2 style="display:none;">info</h2>
-                  <ul>
-                  {{ range where .Pages "Type" "page" }}
-                  {{ range .Pages.ByWeight }}
+        <div id="columns">
+            <section id="info">
+                <h2 style="display:none;">info</h2>
+                <ul>
+                    {{ range where .Pages "Type" "page" }}
+                    {{ range .Pages.ByWeight }}
                     <li><a href="{{.RelPermalink}}">{{.Title}}</a></li>
                     {{ end }}
                     {{ end }}
                     <li><a href="/up_log/index.xml">rss</a></li>
                     <li><a href="https://slit.margot.maison">slit of mind</a> (blog)</li>
-                    </ul>
-                </section>
-                <section id="working">
-              <h2>working</h2>
+                </ul>
+            </section>
+            <section id="working">
+                <h2>working</h2>
                 <ul>
                     <li>
                         <a href="https://slit.margot.maison/tags/borathebrain/">Bora the Brain WIP</a>: longer
@@ -37,10 +43,10 @@
                         currently in progress, hoping to finish sometime in 2027.
                     </li>
                 </ul>
-            <img src="/images/nymph1.png" class="pixel" width="234" height="173" alt="nymph">
-                </section>
-                <section id="comics">
-            <h2>comics</h2>
+                <img src="/images/nymph1.png" class="pixel" width="234" height="173" alt="nymph">
+            </section>
+            <section id="comics">
+                <h2>comics</h2>
                 <ul>
                     {{ range where .Pages "Type" "comics" }}
                     {{ range .Pages.ByLastmod.Reverse }}
@@ -50,7 +56,8 @@
                     </li>
                     {{ end }}
                     {{ end }}
-                    <li>2012-09-01 ..... <a href="https://nycartoonlibrary.org/margotspider.html">Spider's Visit</a> (at nycartoonlibrary.org)</li>
+                    <li>2012-09-01 ..... <a href="https://nycartoonlibrary.org/margotspider.html">Spider's Visit</a> (at
+                        nycartoonlibrary.org)</li>
                 </ul>
                 <h3>very short oneshots</h3>
                 <ul>
@@ -63,16 +70,16 @@
                     {{ end }}
                     {{ end }}
                 </ul>
-               <img src="/images/line2.png" class="pixel" width="175" height="45" alt="line 2">
-                </section>
-<section>
-            <h2>drawings/paintings</h2>
+                <img src="/images/line2.png" class="pixel" width="175" height="45" alt="line 2">
+            </section>
+            <section>
+                <h2>drawings/paintings</h2>
                 <ul>
                     {{ range where .Pages "Type" "art"}}
                     {{ range .Pages.ByLastmod.Reverse }}
                     <li>{{ .Lastmod.Format "2006-01-02" }}
-                      .....
-                      <a href="{{.RelPermalink}}">{{.Title}}</a>
+                        .....
+                        <a href="{{.RelPermalink}}">{{.Title}}</a>
                         {{- if
                         .Params.tags }}
                         <span
@@ -85,8 +92,8 @@
                     {{ end }}
                     {{ end }}
                 </ul>
-               <img src="/images/line3.png" class="pixel" width="156" height="60" alt="line 3">
-            <h2>illustration</h2>
+                <img src="/images/line3.png" class="pixel" width="156" height="60" alt="line 3">
+                <h2>illustration</h2>
                 <ul>
                     {{ range where .Pages "Type" "illus" }}
                     {{ range .Pages.ByLastmod.Reverse }}
@@ -97,9 +104,9 @@
                     {{ end }}
                     {{ end }}
                 </ul>
-</section>
-<section>
-            <h2>elsewhere</h2>
+            </section>
+            <section>
+                <h2>elsewhere</h2>
                 <ul>
                     <li>
                         <a href="https://www.pixiv.net/en/users/83480423">pixiv</a>
@@ -127,9 +134,10 @@
                     </li>
                 </ul>
                 <img src="/images/ray3.png" class="pixel" width="293" height="247" alt="ray 3">
-                </section>
-            </div>
-</main>
-{{- partial "footer.html" . -}}
+            </section>
+        </div>
+    </main>
+    {{- partial "footer.html" . -}}
 </body>
+
 </html>
