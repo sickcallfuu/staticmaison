@@ -28,6 +28,7 @@ body {
 :root {
   --bg: #f5f5f5;
   --text: #262626;
+  --accent: #ddd6fe;
 }
 
 body {
@@ -73,7 +74,8 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bolder;
   text-transform: uppercase;
   -webkit-column-break-inside: avoid;
   page-break-inside: avoid;
@@ -114,8 +116,12 @@ a[href]:visited {
   color: #525252;
 }
 
+.highlight {
+  background-color: #f0c88d;
+}
+
 a[href]:hover {
-  background-color: #ddd6fe;
+  background-color: var(--accent);
 }
 
 :not(a[href]) b,
@@ -135,22 +141,24 @@ address {
   padding-top: 0.4em;
 }
 
-.highlight {
-  background-color: #ddd6fe;
-  border: #8a79ab solid 1px;
-  padding: 0.1em;
-}
-
 header {
   max-width: 100%;
   padding: 0.4em;
   text-align: center;
 }
 
+.breadcrumbs-bottom {
+  margin-top: 1em;
+  padding-bottom: 0.4em;
+  font-size: small;
+}
+
 footer {
+  display: flex;
+  justify-content: space-between;
   font-size: small;
   text-align: center;
-  padding: 0.4em 0.4em 1em 0.4em;
+  padding: 0.4em 0.4em 0em 0.4em;
 }
 
 table {
@@ -203,7 +211,7 @@ img[class*="emoji"][src$=".svg"] {
 }
 
 /*pixelly images*/
-.pixel {
+.pixel, .home-img {
   image-rendering: pixelated;
   image-rendering: -moz-crisp-edges;
   image-rendering: crisp-edges;
@@ -213,7 +221,7 @@ img[class*="emoji"][src$=".svg"] {
 #columns {
   column-count: 4;
   column-width: 18em;
-  column-rule: 1px solid #ddd6fe;
+  column-rule: 1px solid var(--accent);
   column-gap: 1.6em;
   padding: 1em;
   margin: 2em auto;
@@ -290,16 +298,8 @@ img[class*="emoji"][src$=".svg"] {
     background-color: inherit;
   }
 
-  .highlight>a[href] {
-    text-decoration: none;
-  }
-
   hr {
     border: none;
-    border-top: #404040 1px solid;
-  }
-
-  footer {
     border-top: #404040 1px solid;
   }
 
@@ -307,16 +307,16 @@ img[class*="emoji"][src$=".svg"] {
     column-rule: 1px solid #404040;
   }
 
-  img.pixel {
+  .pixel {
     filter: brightness(0) invert(85%);
   }
 
-  img {
-    filter: brightness(0.9) contrast(0.9)
+  .home-img {
+    filter: brightness(0.75);
   }
 
-  img.thumb {
-    filter: brightness(0.8) sepia(24%);
+  img {
+    filter: brightness(0.9) contrast(0.9);
   }
 }
 
