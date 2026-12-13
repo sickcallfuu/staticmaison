@@ -27,7 +27,6 @@ Born 1988 on Long Island, NY, USA. Now living somewhere in the middle of the cou
 *   [henny.cc](gemini://henny.cc) - Gemini capsule, mostly quotes from books I like and a list of media I've watched / read. Requires a gemini client to view (I like [amfora](https://github.com/makew0rld/amfora) and [Lagrange](https://github.com/skyjake/lagrange).)
 
 ## social (?)
-* *henny* on [sdf](https://sdf.org).
 *   *@sickcallfuu* on twitter, instagram, bsky, etc...
 *   *@eggyswans* on instagram
     * I don't check DMs on instagram so it's not a good way to contact me! I also don't update it that often (maybe a couple times a month at most.) If you want to keep up with stuff I'm working on consider using the feed for this site: [margot.maison updates](http://localhost:1313/up_log/index.xml).
